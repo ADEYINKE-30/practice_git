@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container .container-content{
+    display: flex;
+    flex-direction: row;
+    flex: 3;
+    /* justify-content: space-around; */
+    gap: 50px;
+    max-width:500%;
+} 
+.container-content img{
+    /* display: flex;
+    flex-direction: column;
+    flex: 2; */
+    width: 50%;
+    position: relative;
+    /* transition: width 2s, height 5s, opacity 3s; */
+}
+.container-content h4{
+    position: absolute;
+    top:180px;
+    left: 5px;
+    color: white;
+}
+/* .container-content img:hover{
+    width: 10%;
+    height: 500px;
+    opacity: 0.5;
+} */
+/* .container-content h4:hover{
+    overflow: hidden;
+} */

@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+/* ul li{
+    display: ;
+    justify-content: cente;
+    padding: 10px;
+    margin: 10px;
+} */
+.dropdown p{
+    font-size: 20px;
+    font-weight: 400;
+    font-style: italic;
+    background-color: aqua;
+    width: 10%;
+    margin-left: 50px;
+    cursor: pointer;
+}
+
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 50px;
+}
+.dropdown-content{
+    display: none;
+    box-shadow: 5px 5px 10px red;
+    width: 50%;
+    margin-left: 10px;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+a:hover{
+    background-color: blue;
+    color: white;
+}

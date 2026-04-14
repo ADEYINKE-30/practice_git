@@ -1,0 +1,39 @@
+.container{
+    border: 2px solid blueviolet;
+    margin: 20px;
+    background-color: #ffc0cbda;
+    
+
+}
+.error{
+    color: tomato;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-style: italic;
+    font-weight: 400;
+    
+}
+#unique{
+    width: 200px;
+   background-color: blueviolet;
+   border: 1px solid;
+
+}
+
+p{
+    border: 2px solid;
+}
+*{
+    margin: 10px;
+}
+table, tr, th{
+    border: 2px solid red;
+}
+tr td{
+    border: 2px solid green;
+    padding: 10px;
+}
+table{
+    border-collapse: collapse;
+    background-color: white;
+}
